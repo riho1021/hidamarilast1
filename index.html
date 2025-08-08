@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>陽だまりの家</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 外部のもの -->
+     <link rel="icon" href="img/hidamarinoie.PNG" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=M+PLUS+1:wght@100..900&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"> 
+    
+</head>
+
+
+<body>
+  <header id="header">
+    <div class="logo">
+      <img src="img/hidamarinoie.PNG" alt="陽だまり家ロゴ">
+      <h1>陽だまりの家</h1>
+    </div>
+    
+
+    <nav id="navi">
+
+      <ul class="nav-menu">
+        <li ><a href="#greeting">ご挨拶</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#service">サービス内容</a></li>
+        <li><a href="#flow">入居までの流れ</a></li>
+        <li ><a href="#contact">お問合せ</a></li>
+      </ul>
+     
+    </nav>
+
+    <div class="toggle_btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div id="mask"></div>
+  </header>
+
+
+  <main>
+    <div class="mainvisual">
+      <img src="img/yorisou.jpg" alt="寄り添う">
+      <h2>あなたの毎日に<br>優しさと安心を。</h2>
+    </div>
+
+  
+    <section id="greeting" class="greeting container">
+      <h2 class="sec-title">ご挨拶</h2>
+      <p class="sub-title">greeting</p>
+      <div class="text">
+        <p>私たち陽だまりの家は人生の大切なひとときを安心して過ごしていただける<br>
+            最期の場所として地域に根ざしたあたたかな介護を目指し、<br>ご本人が自分らしく、毎日を穏やかに<br>そして笑顔で過ごされるよう、
+            職員一人ひとりが寄り添うケアを心がけております。<br>
+            施設の名前である『陽だまりの家』には太陽のぬくもりのように優しく包み込む居場所で<br>ありたいという思いが込められています。</p>
+      </div>
+      <div class="image-about">
+        <img src="img/president.jpg" alt="社長">
+      </div>
+    </section>
+
+    <!-- セクションは全幅で中身だけcontainerにしたいときはdivを中に入れる -->
+    <section id="news" class="news container">
+    <ul class="news-list">
+      <h2>お知らせ</h2>
+      <p>topics</p>
+      <li>
+        <img src="img/kuma.png">
+        <div class="news-content">
+          <p class="date">2024.04.01</p>
+          <p class="text"><a href="#">面会制限についてのお知らせを掲載しました。</a></p>
+        </div>
+      </li>
+
+      <li>
+        <img src="img/kuma.png" alt="くま">
+        <div class="news-content">
+          <p class="date">2024.08.24</p>
+          <p class="text"><a href="#">Instagramを開設しました！ぜひご覧ください📸</a></p>
+        </div>
+      </li>
+    </ul>
+
+    </section>
+
+      
+    <section id="service" class="service">
+      <h2 class="sec-title">各施設・サービスのご案内
+        <img src="img/kuma.png" alt="くま">
+        <p class="sub-title">service</p>
+      </h2>
+
+      <div class="grid">
+        <div class="item">
+            <img src="img/tokuyou.jpg" alt="特別養護老人ホーム">
+            <a href="#service" class="btn">詳しくはこちら</a>
+            <div class="item-content">
+              <p class="item-cat">特別養護老人ホーム</p>
+              <p class="item-text">常時介護を必要とする方に入居いただき、日常生活上の支援や介護を提供します。 居室は冷暖房完備の全室個室で、各室には洗面台・高齢者用トイレが設置されておりプライバシーにも十分配慮されています。</p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="img/shortstay.jpg" alt="ショートステイ">
+            <a href="#service" class="btn">詳しくはこちら</a>
+            <div class="item-content">
+              <p class="item-cat">ショートステイ（短期入所生活介護)</p>
+              <p class="item-text">介護を必要とする方に短期間だけご利用いただけるサービスです。個室のお部屋や、他利用者の方々とくつろげる共同生活室で、一人ひとりに合った支援を提供します。</p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="img/deisavis.jpeg" alt="デイサービス">
+            <a href="#service" class="btn">詳しくはこちら</a>
+            <div class="item-content">
+              <p class="item-cat">デイサービス</p>
+              <p class="item-text">高齢者などが日帰りで施設に通い、食事や入浴、機能訓練などの介護サービスやレクリエーションを受けることができる介護サービスです。</p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img  src="img/careplan.jpeg" alt="居宅">
+            <a href="#service" class="btn">詳しくはこちら</a>
+            <div class="item-content">
+              <p class="item-cat">居宅介護支援事業所</p>
+              <p class="item-text">要介護認定者に対して、自宅で自立した生活を送るために、居宅サービス計画書（ケアプラン）の作成やサービス調整を行います。</p>
+            </div>
+        </div>
+        
+      </div>
+      <div class="item-title2">
+        <a href="#service" class="btn">各施設・サービス一覧はこちら</a>
+      </div>
+    </section>
+
+    <section id="flow" class="flow">
+      <h2 class="sec-title">入居までの流れ<img src="img/kuma.png" alt="くま">
+      </h2>
+
+      <div class="chart-container">
+        <div class="step step1">
+          <div class="circle"><span class="number">1</span>
+            <h2>ご相談</h2>
+            <p>まずはお電話でのご相談,もしくはご来園ください。</p>
+            <img src="img/denwa.png">
+          </div>
+        </div>
+
+        <div class="step step2">
+          <div class="circle"><span class="number">2</span>
+            <h2>お申し込み</h2>
+            <p>入居を希望された方へ申込書類一式お渡しします。<br>※施設見学も可能ですのでお気軽にお問合せください。</p>
+          </div>
+        </div>
+
+        <div class="step step3">
+          <div class="circle"><span class="number">3</span>
+            <h2>入所受付</h2>
+            <p>面談等の情報をもとに入居の可否と入居していただく情報を正式に決定します。</p>
+          </div>
+        </div>
+
+        <div class="step step4">
+          <div class="circle"><span class="number">4</span>
+            <h2>ご連絡</h2>
+            <p>入所が決定しましたらご連絡いたします。</p>
+          </div>
+        </div>
+
+        <div class="step step5">
+          <div class="circle"><span class="number">5</span>
+            <h2>ご案内</h2>
+            <p>ご入所前のご案内、契約のためご来園いただきます。<br>※入居日や重要事項などのご説明</p>
+          </div>
+        </div>
+
+        <div class="step step6">
+          <div class="circle"><span class="number">6</span>
+            <h2>ご入所</h2>
+            <p>ご本人様とご来園いただきます。</p>
+            <img src="img/nyuucyo.jpeg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="contact container">
+      <div class="box">
+        <div class="logo-area">
+          <p>ご相談・お問い合わせ施設見学申し込み</p>
+        </div>
+
+        <div class="facility-name">
+          <p>特別養護老人ホーム <span>陽だまりの家</span></p>
+        </div>
+       </div>
+
+      <div class="contact-content">
+        <p class="message">お気軽にお問い合わせ下さい！</p>
+        <div class="phone-area">
+          <span class="phone-icon">☎</span>
+          <span class="phone-number">03-3641-1905</span>
+        </div>
+        <p class="time">相談時間：月曜から土曜の午前9時〜午後5時まで<br>
+        （但し、祝祭日及び年末年始を除く）</p>
+      </div>
+    </section>
+  </main>
+
+
+
+  <footer class="site-footer">
+    <a class="to-top" href="#"></a>
+    <div class="footer-info">
+      <div class="footer-left">
+        <img src="img/hidamarinoie.PNG" alt="陽だまり" class="footer-logo">
+        <div class="footer-text">
+          <p>陽だまりの家</p>
+          <p>〒123-0000 東京都新宿区</p>
+          <p>TEL：03-1111-1233　FAX：11-1111-1114</p>
+          <p>Copyright©社会福祉法人陽だまりの家 All Rights Reserved.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#">個人情報保護方針</a>｜
+        <a href="#">サイトポリシー</a>｜
+        <a href="#">サイトマップ</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+    <!-- プラグイン「slick」のjsを読み込む -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
